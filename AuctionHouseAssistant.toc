@@ -1,0 +1,18 @@
+## Interface: 11509, 20506, 16001
+## Title: Auction House Assistant
+## Notes: Auction house: a sell price from the median of the listings, your past sales, market moves from Auctionator's scans (/market).
+## Version: 0.5.0
+## Author: John Dezzer
+## OptionalDeps: JohnDezzerAdventurerAssistant, Auctionator
+## SavedVariables: AuctionHouseAssistantGlobal
+## SavedVariablesPerCharacter: AuctionHouseAssistantDB
+## X-Category: Auction
+## X-License: MIT
+
+Guard.lua
+Errors.lua
+Look.lua
+MinimapButton.lua
+AuctionSell.lua
+Market.lua
+Options.lua
